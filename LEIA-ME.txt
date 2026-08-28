@@ -1,0 +1,1 @@
+Abra o arquivo index.html com duplo clique. Mantenha styles.css, script.js e a pasta imagens no mesmo diretório.
